@@ -1,0 +1,7 @@
+nm=('naman',15,11.63,True)
+print(nm)
+nmm=(16,46,15,63,7,15,15,74,83)
+print(nmm)
+print(nmm.count(15))
+print(nmm[1:4])
+print(nmm[:5])
